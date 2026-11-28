@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="ks_external" path="KlipperPhone/" />
+    <files-path name="ks_internal" path="KlipperPhone/" />
+</paths>
