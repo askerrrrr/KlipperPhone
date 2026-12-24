@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KlipperPhone Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the KlipperPhone Android application.">
+<link rel="canonical" href="https://askerrrrr.github.io/KlipperPhone/privacy.html">
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.65;
+    max-width: 860px;
+    margin: 36px auto;
+    padding: 0 20px;
+    color: #1f2328;
+    background: #ffffff;
+  }
+  h1 { font-size: 1.9em; margin-bottom: 0.5em; }
+  h2 {
+    font-size: 1.25em;
+    margin-top: 1.6em;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 0.2em;
+  }
+  code {
+    background: #f3f4f6;
+    padding: 0.1em 0.3em;
+    border-radius: 4px;
+    font-size: 0.95em;
+  }
+  li { margin: 0.25em 0; }
+  footer {
+    margin-top: 2.5em;
+    padding-top: 1em;
+    border-top: 1px solid #e5e7eb;
+    color: #57606a;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+<h1>KlipperPhone Privacy Policy</h1>
+
+<p><strong>Effective date:</strong> 24 December 2026</p>
+<p><strong>Operator:</strong> ACKEP (developer of KlipperPhone)</p>
+<p><strong>Contact:</strong> <a href="mailto:hommeideal@ya.ru">hommeideal@ya.ru</a></p>
+
+<p>This Privacy Policy explains how the KlipperPhone Android application ("the App") handles information. KlipperPhone is an unofficial open-source client for Klipper/Moonraker; it is not affiliated with Klipper, Moonraker or the KlipperScreen project.</p>
+
+<h2>Summary</h2>
+<p>KlipperPhone does not collect, transmit to the developer, sell or share personal data. There are no accounts, no advertising, no analytics, no crash-reporting SDK and no developer-operated server. The App is a local-network control panel that connects only to the Moonraker address entered by the user.</p>
+
+<h2>Information stored locally on the device</h2>
+<ul>
+  <li><strong>Connection settings:</strong> Moonraker host, port, an optional Moonraker API key, and the selected printer. These are stored in the App's private SharedPreferences so they are available on the next launch.</li>
+  <li><strong>Application settings:</strong> demo mode, file-browser sorting and display preferences.</li>
+  <li><strong>KlipperPhone.conf:</strong> the user's printer configuration. By default it is stored in the <code>KlipperPhone</code> folder at the root of the device's shared storage (or an SD card), so the user can edit it with an external editor; if storage access is not available, the App uses an app-private copy.</li>
+  <li><strong>Transient data:</strong> temperature graph history and the file list are kept in memory while the App is running.</li>
+</ul>
+<p>The developer has no access to this data. The Moonraker API key, if configured, is sent only to the Moonraker server address entered by the user, to authenticate that local connection.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Internet and network state:</strong> to connect to the Moonraker/Klipper server specified by the user over the local network (WebSocket/HTTP) and to load file thumbnails from that server.</li>
+  <li><strong>Files / all-files access (<code>WRITE_EXTERNAL_STORAGE</code> on Android 8–10; <code>MANAGE_EXTERNAL_STORAGE</code> on Android 11+):</strong> used only to read and write <code>KlipperPhone.conf</code> and its included files in the <code>KlipperPhone</code> folder at the shared-storage root, matching KlipperScreen compatibility. Other files are not accessed, uploaded or shared. If the permission is denied, the App works with an app-private copy.</li>
+  <li><strong>Wake lock / keeping the screen on:</strong> used to keep the screen available while the control panel is open.</li>
+</ul>
+<p>The App does not request camera, microphone, location, contacts, phone, SMS or install-packages permissions.</p>
+
+<h2>Sharing and third parties</h2>
+<p>No information is shared with the developer or third parties. The App does not include advertising, analytics, billing or tracking SDKs. Connections are made only to the Moonraker server configured by the user; depending on that address, local traffic may use HTTP/WebSocket without encryption, and the user is responsible for securing their local network.</p>
+<p>The App uses open-source libraries (AndroidX, Jetpack Compose, OkHttp, AndroidSVG, kotlinx.serialization) that operate locally.</p>
+
+<h2>Data retention and deletion</h2>
+<p>Locally stored settings and data remain on the device until the user clears the App's data or uninstalls the App. <code>KlipperPhone.conf</code> in shared storage can be deleted manually by the user at any time. No developer-held data exists to request deletion of.</p>
+
+<h2>Children's privacy</h2>
+<p>The App does not knowingly collect information from anyone, including children. It is a technical tool for controlling 3D printers.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be published at this URL with a new effective date. Continued use of the App after an update constitutes acceptance of the updated policy.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:hommeideal@ya.ru">hommeideal@ya.ru</a></p>
+
+<footer>
+  <p>KlipperPhone — unofficial Android interpretation of KlipperScreen. Source code: <a href="https://github.com/askerrrrr/KlipperPhone">github.com/askerrrrr/KlipperPhone</a> (GNU AGPL-3.0).</p>
+</footer>
+</body>
+</html>
